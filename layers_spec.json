@@ -1,0 +1,34 @@
+{
+  "brand": "SHAAIB | وثائقيات متنوعة",
+  "concept": "02 - Documentary Ribbon (شريط السرد)",
+  "engine": "Pure Vector SVG + HyperFrames HTML/CSS/JS Contract + Chromium 156 Deterministic seek(t)",
+  "zero_raster_cutouts": true,
+  "arabic_typography_verified": "Whole connected Arabic phrase revealed via matte mask with local @font-face NotoKufiArabic-Bold.ttf",
+  "acts": [
+    {
+      "act": "01 Opening",
+      "window": "0.05s - 1.55s",
+      "technique": "SVG stroke-dashoffset wireframe trace + getPointAtLength() light tip"
+    },
+    {
+      "act": "02 Assembly",
+      "window": "1.35s - 3.05s",
+      "technique": "Staggered independent multi-facet vector extrusion & transform"
+    },
+    {
+      "act": "03 Ignition",
+      "window": "2.90s - 4.15s",
+      "technique": "Accent core spring/trim ignition + feGaussianBlur bloom + clipped metallic sheen"
+    },
+    {
+      "act": "04 Typography",
+      "window": "3.95s - 5.25s",
+      "technique": "Per-letter matte reveal (SHAAIB) + trim divider + connected Arabic matte reveal (وثائقيات متنوعة)"
+    },
+    {
+      "act": "05 Signature",
+      "window": "5.25s - 6.50s",
+      "technique": "Living studio hold with ambient breathing glow, dust drift & second sheen glint"
+    }
+  ]
+}
